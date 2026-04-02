@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wsl -d podman-machine-default -- hostname -I)",
+      "Bash(wsl -d podman-machine-default -- ip addr show eth0)",
+      "Bash(MONGO_URI=mongodb://172.22.138.226:27017/myapp npx tsx src/server.ts)",
+      "Bash(git -C /c/Users/lenovo/dev/mongoose-users-api rev-parse --git-dir)"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(podman ps:*)",
+      "Bash(wsl -d podman-machine-default -- podman run -d --name mongo-users-api -p 27017:27017 -v mongo-data:/data/db docker.io/library/mongo:latest)"
+    ]
+  }
+}
